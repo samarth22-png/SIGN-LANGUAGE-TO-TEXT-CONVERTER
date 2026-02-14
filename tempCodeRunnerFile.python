@@ -1,0 +1,10 @@
+n = int(input())
+
+for i in range(n):
+    if i%3 == 0:
+        print("FiZZ")
+    elif i%5 == 0:
+        print("BuZZ")
+    else:
+        print(f"result is {i}")
+
